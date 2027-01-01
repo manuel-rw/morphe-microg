@@ -13,7 +13,7 @@
     <string name="dialog_confirm_button">제거</string>
     <string name="dialog_cancel_button">취소</string>
     <string name="snackbar_remove_account">계정 \'%s\'을 제거하였습니다</string>
-    <string name="snackbar_undo_button">계정 삭제</string>
+    <string name="snackbar_undo_button">실행 취소</string>
     <string name="gms_settings_name">MicroG 설정</string>
     <string name="gms_settings_summary">MicroG 서비스를 설정하세요.</string>
     <string name="just_a_sec">잠시만 기다리세요…</string>
